@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<!--Se llama al archivo JavaScript-->
+    <script type="text/javascript" src="salario.js"></script>
+
+   <!--Se llama al estilo--> 
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+
+</head>
+<body>
+<h1>Salario</h1>
+
+<!--calcular el total de los salarios para 5 empleados-->
+
+<form action="salario.js">
+    <!--cajas de texto para ingresar los salarios-->
+   <input type="text"   id="empleado1" placeholder="Salario empleado 1"><br>
+    <input type="text"  id="empleado2" placeholder="Salario empleado 2"><br> 
+    <input type="text"  id="empleado3" placeholder="Salario empleado 3"><br>
+    <input type="text"  id="empleado4" placeholder="Salario empleado 4"><br>
+    <input type="text"  id="empleado5" placeholder="Salario empleado 5"><br>
+    <!--boton para hacer el calculo de los salarios-->
+    <button type="button" onclick="sumarsalarios()">Calcular</button>
+    <!--etiqueta de parrafo para mostar la cantidad-->
+    <p id="resultado"></p>
+</form>
+
+
+</body>
+</html>
